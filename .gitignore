@@ -1,0 +1,10 @@
+__pycache__/
+out/
+comp.json
+competition.json
+quota.json
+kit.tar.gz
+kit/
+transcripts.tar.gz
+muse-usage.jsonl
+prompt-screening.txt
